@@ -1,8 +1,8 @@
-# youneek.dev
+# youneek.dev™
 
-Homepage for [youneek.dev](https://youneek.dev), Andrew Gray's YouNeeK tools hub. Served by the `youneek-dev-home` Worker as static assets from `public/`.
+Homepage for [youneek.dev](https://youneek.dev), Andrew Gray's YouNeeK™ tools hub. Served by the `youneek-dev-home` Worker as static assets from `public/`.
 
-Product subdomains such as CloudRipper and Death Terminal live in their own repositories.
+Product subdomains such as CloudRipper™ and Death Terminal™ live in their own repositories.
 
 ## Deploy
 
