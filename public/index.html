@@ -187,6 +187,18 @@
           <img class="live" src="images/tools/forge-live.webp" alt="" width="800" height="500" loading="lazy" /></div>
         <div class="body"><h2>Henad™</h2><p>The architecture of understanding.</p><span class="go">henad.youneek.dev <i aria-hidden="true">→</i></span></div>
       </a></li>
+      <li><a class="card" data-lock="youneek-time" href="https://apps.apple.com/us/app/youneek-time/id6758902769" target="_blank" rel="noopener">
+        <div class="media"><span class="badge">iOS</span>
+          <img class="art" src="images/tools/youneek-time.webp" alt="" width="800" height="500" />
+          <img class="live" src="images/tools/youneek-time-live.webp" alt="" width="800" height="500" loading="lazy" /></div>
+        <div class="body"><h2>YouNeek Time</h2><p>A base-ten clock app.</p><span class="go">Download on the App Store <i aria-hidden="true">→</i></span></div>
+      </a></li>
+      <li><a class="card" data-lock="youneek-369" href="https://apps.apple.com/us/app/youneek-369/id6758226028" target="_blank" rel="noopener">
+        <div class="media"><span class="badge">iOS</span>
+          <img class="art" src="images/tools/youneek-369.webp" alt="" width="800" height="500" />
+          <img class="live" src="images/tools/youneek-369-live.webp" alt="" width="800" height="500" loading="lazy" /></div>
+        <div class="body"><h2>YouNeek 369</h2><p>A rhythm app.</p><span class="go">Download on the App Store <i aria-hidden="true">→</i></span></div>
+      </a></li>
     </ul>
 
     <div class="studio-wrap">
@@ -227,7 +239,7 @@
     const keySVG='<svg viewBox="0 0 64 28" aria-hidden="true"><circle cx="12" cy="14" r="9" fill="none" stroke="currentColor" stroke-width="4"/><path d="M21 12h40v4h-6v7h-5v-7h-5v5h-5v-5H21z" fill="currentColor"/></svg>';
     const vaults=[];
     document.querySelectorAll('.tools>li>.card, .studio-wrap>.card').forEach(card=>{
-      const id=new URL(card.href).hostname, name=card.querySelector('h2').textContent;
+      const id=card.dataset.lock||new URL(card.href).hostname, name=card.querySelector('h2').textContent;
       const v=document.createElement('div');v.className='vault';v.style.setProperty('--c',getComputedStyle(card).getPropertyValue('--c'));
       card.replaceWith(v);v.appendChild(card);
       const ch=document.createElement('div');ch.className='chains';
