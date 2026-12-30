@@ -85,12 +85,27 @@
     .studio-wrap{margin-top:40px}
     .studio .row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr)}
     .studio .media{aspect-ratio:auto;min-height:220px}
+    .apps-wrap{margin-top:40px}
+    .apps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;list-style:none;margin:0;padding:0}
+    .apps>li{display:flex;flex-direction:column}
+    .app{--c:var(--cy);display:flex;flex-direction:column;gap:8px;height:100%;text-decoration:none;padding:16px 18px 18px;
+      background:linear-gradient(160deg,rgba(15,20,38,.92),rgba(6,8,16,.95));
+      border:1px solid color-mix(in srgb,var(--c) 45%,transparent);
+      clip-path:polygon(0 0,calc(100% - 18px) 0,100% 18px,100% 100%,18px 100%,0 calc(100% - 18px));
+      transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s,border-color .35s}
+    .app:hover,.app:focus-visible{transform:translateY(-4px);border-color:var(--c);box-shadow:0 0 0 1px var(--c),0 14px 40px -10px color-mix(in srgb,var(--c) 60%,transparent)}
+    .app h3{font-family:Orbitron,sans-serif;font-size:1rem;margin:0;color:#fff;letter-spacing:.06em}
+    .app h3::first-letter{color:var(--c)}
+    .app p{margin:0;color:var(--muted);font-size:.82rem;line-height:1.5;flex:1}
+    .app .go{margin-top:4px}
+    .app:hover .go i,.app:focus-visible .go i{transform:translateX(6px)}
+    .time{--c:var(--cy)}.rhythm{--c:var(--mg)}
     footer{text-align:center;color:var(--muted);font-size:.75rem;letter-spacing:.2em;padding:0 20px 40px}
     @media (max-width:640px){.studio .row{grid-template-columns:1fr}.studio .media{min-height:200px}}
     @media (prefers-reduced-motion:reduce){
       *,*::before,*::after{animation:none!important;transition:none!important}
       h1::before,h1::after{display:none}
-      .card:hover{transform:none}
+      .card:hover,.app:hover{transform:none}
     }
     /* ===== chains & keys ===== */
     .vault{position:relative;display:flex;flex-direction:column;gap:12px;height:100%}
@@ -188,6 +203,22 @@
         <div class="body"><h2>Henad™</h2><p>The architecture of understanding.</p><span class="go">henad.youneek.dev <i aria-hidden="true">→</i></span></div>
       </a></li>
     </ul>
+
+    <div class="apps-wrap" id="apps">
+      <h2 class="sec">APPS</h2>
+      <ul class="apps">
+        <li><a class="app time" href="https://apps.apple.com/us/app/youneek-time/id6758902769">
+          <h3>YouNeeK™ Time™</h3>
+          <p>A base-ten clock: ten seconds a minute, ten minutes an hour, ten hours a day.</p>
+          <span class="go">Download on the App Store <i aria-hidden="true">→</i></span>
+        </a></li>
+        <li><a class="app rhythm" href="https://apps.apple.com/us/app/youneek-369/id6758226028">
+          <h3>YouNeeK™ 369™</h3>
+          <p>A rhythm app in three phases — creation, harmony, and completion.</p>
+          <span class="go">Download on the App Store <i aria-hidden="true">→</i></span>
+        </a></li>
+      </ul>
+    </div>
 
     <div class="studio-wrap">
       <h2 class="sec">THE_STUDIO</h2>
